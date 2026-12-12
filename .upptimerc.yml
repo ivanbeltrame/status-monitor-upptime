@@ -6,11 +6,14 @@ sites:
   - name: ivanbeltrame.com
     url: https://www.ivanbeltrame.com
     
-  - name: ivanweather.com
-    url: https://www.ivanweather.com
+  - name: weather.ivanbeltrame.com
+    url: https://weather.ivanbeltrame.com
 
   - name: Analisi graduatorie PoliTo
     url: https://graduatorie-polito.ivanbeltrame.com
+
+  - name: Secret Santa
+    url: https://secret-santa.ivanbeltrame.com
     
   - name: Apps
     url: https://apps.ivanbeltrame.com
